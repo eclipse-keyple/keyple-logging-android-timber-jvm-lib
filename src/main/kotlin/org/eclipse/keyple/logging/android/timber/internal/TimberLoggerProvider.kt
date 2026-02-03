@@ -15,8 +15,8 @@ import org.eclipse.keyple.core.util.logging.Logger
 import org.eclipse.keyple.core.util.logging.spi.LoggerProvider
 
 /**
- * Provides an implementation of the [LoggerProvider] interface that creates loggers leveraging the
- * Android Timber logging framework.
+ * Provides an implementation of the Keyple's [LoggerProvider] interface that creates loggers
+ * leveraging the Android Timber logging framework.
  *
  * <p>This implementation is intended to standardize the creation of logger instances while
  * utilizing Android Timber for actual logging operations, ensuring compatibility with Android-based

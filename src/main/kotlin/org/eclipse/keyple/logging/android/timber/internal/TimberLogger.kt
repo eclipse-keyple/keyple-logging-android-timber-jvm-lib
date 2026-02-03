@@ -15,8 +15,8 @@ import org.eclipse.keyple.core.util.logging.Logger
 import timber.log.Timber
 
 /**
- * An implementation of the [Logger] interface that delegates all logging operations to Android
- * Timber.
+ * An implementation of the Keyple's [Logger] interface that delegates all logging operations to
+ * Android Timber.
  *
  * **Note:** `isXxxEnabled()` methods return true if a least one Timber tree is planted, because
  * Timber does not expose runtime log level state. Filtering is delegated to Timber Trees.
