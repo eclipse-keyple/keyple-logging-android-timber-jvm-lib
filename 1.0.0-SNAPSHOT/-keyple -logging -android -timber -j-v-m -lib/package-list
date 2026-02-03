@@ -1,0 +1,7 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+$dokka.location:org.eclipse.keyple.logging.android.timber.internal////PointingToDeclaration/-keyple -logging -android -timber -j-v-m -lib/org.eclipse.keyple.logging.android.timber.internal/index.html
+$dokka.location:org.eclipse.keyple.logging.android.timber.internal/TimberLoggerProvider///PointingToDeclaration/-keyple -logging -android -timber -j-v-m -lib/org.eclipse.keyple.logging.android.timber.internal/-timber-logger-provider/index.html
+$dokka.location:org.eclipse.keyple.logging.android.timber.internal/TimberLoggerProvider/TimberLoggerProvider/#/PointingToDeclaration/-keyple -logging -android -timber -j-v-m -lib/org.eclipse.keyple.logging.android.timber.internal/-timber-logger-provider/-timber-logger-provider.html
+$dokka.location:org.eclipse.keyple.logging.android.timber.internal/TimberLoggerProvider/getLogger/#kotlin.String/PointingToDeclaration/-keyple -logging -android -timber -j-v-m -lib/org.eclipse.keyple.logging.android.timber.internal/-timber-logger-provider/get-logger.html
+org.eclipse.keyple.logging.android.timber.internal
